@@ -4,6 +4,15 @@
     <title>Moment Finder</title>
     <item>
       <title>Version 1.0.0</title>
+      <pubDate>Mon, 07 Dec 2026 22:18:10 +0000</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Videos with no timecode, such as phone clips, now use their own frame rate, so XML and EDL in and out points land in the right place</li><li>New XML export: a selects timeline for DaVinci Resolve (free or Studio) and Premiere Pro</li><li>The EDL export is now labelled for Premiere Pro (Resolve can&#x27;t import audio EDLs)</li><li>Premiere selects sequences use the recordings&#x27; frame rate and timecode</li><li>An OpenAI account with no API credit now says so instead of &quot;Rate limited&quot;</li></ul>]]></description>
+      <enclosure url="https://github.com/sixtyfivexsixtyfivexsixtyfive/moment-finder-releases/releases/download/v1.0.0/Moment-Finder-1.0.0-mac-arm64.zip" length="53165014" type="application/octet-stream" sparkle:edSignature="Twh5hvcDfi6xXiBr02vlStbdauPaxLZc/Jd00wEuirK9hwNyLdIq80e3KELkHpY0RJb8MJo4xsBQ0kcPJJHEDA=="/>
+    </item>
+    <item>
+      <title>Version 1.0.0</title>
       <pubDate>Mon, 07 Dec 2026 17:16:38 +0000</pubDate>
       <sparkle:version>41</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
