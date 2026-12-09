@@ -4,6 +4,15 @@
     <title>Moment Finder</title>
     <item>
       <title>Version 1.0.0</title>
+      <pubDate>Wed, 09 Dec 2026 18:18:30 +0000</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Settings shows the new subscription price: $49.99/year</li></ul>]]></description>
+      <enclosure url="https://github.com/sixtyfivexsixtyfivexsixtyfive/moment-finder-releases/releases/download/v1.0.0/Moment-Finder-1.0.0-win64-setup.exe" length="61464647" type="application/octet-stream" sparkle:version="46" sparkle:shortVersionString="1.0.0" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /NORESTART /RELAUNCH=1" sparkle:edSignature="lUYB1zltctd1uHy6f9Ll9MndpOsKCHjts4Z6Kb2OcfziOplJ8iXAG/sYV0HcY92Bn+WRm0ge21PMulI9Wa74DA=="/>
+    </item>
+    <item>
+      <title>Version 1.0.0</title>
       <pubDate>Mon, 07 Dec 2026 22:15:23 +0000</pubDate>
       <sparkle:version>44</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
