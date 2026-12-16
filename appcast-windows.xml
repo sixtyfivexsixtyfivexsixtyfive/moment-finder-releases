@@ -3,6 +3,15 @@
   <channel>
     <title>Moment Finder</title>
     <item>
+      <title>Version 1.0.1</title>
+      <pubDate>Wed, 16 Dec 2026 23:32:17 +0000</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Offload card: copy a recorder&#x27;s card, check every copied file against the card, and transcribe the takes at the same time</li><li>Media holds several folders: add them with Choose folder, fold them up, take them off the list, and search them together</li><li>An offloaded card appears under Media as soon as its files are copied and checked</li></ul>]]></description>
+      <enclosure url="https://github.com/sixtyfivexsixtyfivexsixtyfive/moment-finder-releases/releases/download/v1.0.1/Moment-Finder-1.0.1-win64-setup.exe" length="61552373" type="application/octet-stream" sparkle:version="56" sparkle:shortVersionString="1.0.1" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /NORESTART /RELAUNCH=1" sparkle:edSignature="f9ueqI48gSqQY4iIdRZVHG4Cr7z6FCYWHtfrVSbh7oaegASDHn5VDTHz8eip2SvVRlNXCnBLi8pED+fMqghUBg=="/>
+    </item>
+    <item>
       <title>Version 1.0.0</title>
       <pubDate>Wed, 09 Dec 2026 18:18:30 +0000</pubDate>
       <sparkle:version>46</sparkle:version>
